@@ -47,12 +47,10 @@
 <h2 id="live-walkthrough">🎬 Live Walkthrough</h2>
 
 <div align="center">
-  <img src="./assets/demo.gif" alt="Travroidd Live Interactive Walkthrough" width="100%" />
+  <img src="./assets/walkthrough.svg" alt="Travroidd Animated 4-Stage Booking & E-Ticket Pipeline" width="100%" />
   <br />
-  <sub><em>Interactive flow: Destination discovery → Authoritative price calculation → Boarding-pass e-ticket → Retina PNG Share & A4 Voucher PDF</em></sub>
+  <sub><em>Interactive flow: Destination discovery &amp; EN/TA/HI → Authoritative paise quote → Razorpay HMAC + Seat Lock → Boarding-pass &amp; Retina PNG Share</em></sub>
 </div>
-
-> **Setup note for portfolio maintainers:** Capture a 12–18 second 60fps screen recording of the live booking and boarding-pass share flow on [www.travroidd.in](https://www.travroidd.in) and save it directly as `./assets/demo.gif` to activate the hero preview above. See [`GIT_PUBLISH_COMMANDS.txt`](./GIT_PUBLISH_COMMANDS.txt) for exact framing suggestions.
 
 ---
 
@@ -187,7 +185,7 @@ Dive deeper into the architecture, engineering tradeoffs, prompt workflow, and d
 | [**`HOW-WE-MADE.md`**](./HOW-WE-MADE.md) | Engineering Deep Dive | Color tokens, font stack, route-splitting strategy, 3-phase motion math, API Gateway pattern, security model, and real Problem → Fix retrospective. |
 | [**`PROMPTS.md`**](./PROMPTS.md) | AI Prompt Blueprint | Ordered architectural brief, UI/API build prompts, and multi-pass refinement prompts used to iterate Travroidd to production quality. |
 | [**`PSEUDOCODE.md`**](./PSEUDOCODE.md) | Core Algorithm Specs | Structured logic for paise group pricing, 3-phase flight curve, swipe-to-close `100dvh` drawer, Retina PNG e-ticket canvas, Razorpay HMAC transition, and IST expiry guard. |
-| [`GIT_PUBLISH_COMMANDS.txt`](./GIT_PUBLISH_COMMANDS.txt) | Publication Checklist | Exact screenshot capture list (`01`–`08` + `demo.gif`) and standalone `git init` → `git push` publishing commands. |
+| [`GIT_PUBLISH_COMMANDS.txt`](./GIT_PUBLISH_COMMANDS.txt) | Publication Checklist | Screenshot capture specifications (`01`–`08`) and standalone `git init` → `git push` publishing commands. |
 
 ---
 
