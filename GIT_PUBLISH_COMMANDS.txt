@@ -1,0 +1,96 @@
+================================================================================
+TRAVROIDD CASE STUDY — SCREENSHOT CHECKLIST & STANDALONE GIT PUBLISH COMMANDS
+================================================================================
+
+PART 1: SCREENSHOTS & DEMO GIF CAPTURE CHECKLIST
+--------------------------------------------------------------------------------
+Capture each view from the live site (https://www.travroidd.in) or local preview
+using clean demo data (never capture real customer phone numbers, personal
+emails, admin credentials, or test tokens).
+
+Save files directly inside the paths shown below so README.md renders every
+visual immediately upon pushing to GitHub:
+
+1. ./assets/demo.gif (1280x720 or 1440x810, 12-18s, 30-60fps, < 10 MB)
+   - Show: Home hero search -> Selecting a destination -> Live group price quote
+     -> Opening /my-bookings -> Clicking "Share" to generate E-Ticket PNG.
+
+2. ./screenshots/01-home-hero-search.png (Desktop 1440x900)
+   - Route: /
+   - Frame: Navbar with EN/TA/HI selector, Royal Blue/Deep Navy hero & search bar.
+
+3. ./screenshots/02-destinations-and-detail.png (Desktop 1440x900)
+   - Route: /destinations/kerala (or stitched grid + itinerary view)
+   - Frame: Destination gallery, batch departure dates, FlightCompanion SVG.
+
+4. ./screenshots/03-budget-trips-calculator.png (Desktop 1440x900)
+   - Route: /budget-trips
+   - Frame: Group category selector (Family / College IV / School Tour) + fare
+     breakdown with age/volume slabs.
+
+5. ./screenshots/04-booking-checkout-razorpay.png (Desktop 1440x900)
+   - Route: /book
+   - Frame: Passenger roster form & 30% advance / 7-day full split summary
+     (do not capture live payment keys or OTP screens).
+
+6. ./screenshots/05-boarding-pass-tickets.png (Desktop 1440x900)
+   - Route: /my-bookings (demo account / redacted phone)
+   - Frame: Compact Two-Stub Boarding-Pass card showing Takeoff (Share) and
+     Landing (Download) buttons + one expanded "View Details" ticket.
+
+7. ./screenshots/06-retina-eticket-share-png.png (Direct Output File 1080x1350)
+   - Action: Click the "Share" button on a sample ticket card and save the
+     generated `travroidd-ticket-TRV-*.png` here (with demo contact info).
+
+8. ./screenshots/07-executive-my-account.png (Desktop 1440x900)
+   - Route: /my-account
+   - Frame: Compact white executive header over #F8FAFC canvas & clean topic `>`
+     navigation rows (Personal Info, Passengers, Wishlist, Cart, Offers, Prefs).
+
+9. ./screenshots/08-mobile-drawer-320px.png (Mobile 320x568 or 375x812)
+   - Route: / (mobile viewport with slide-out navigation drawer open)
+   - Frame: Full 100dvh mobile drawer aligned edge-to-edge with zero scrollbar
+     bleed or horizontal overflow.
+
+
+PART 2: STANDALONE PUBLIC GITHUB PUBLISH COMMANDS (Windows PowerShell)
+--------------------------------------------------------------------------------
+IMPORTANT: Run these commands INSIDE `travroidd-case-study` so this portfolio
+showcase publishes to its own clean public repository (do NOT push secrets or
+private application source code).
+
+# 1. Navigate into the standalone showcase folder
+cd y:\Travroidd\travroidd\travroidd-case-study
+
+# 2. Double-check folder contents contain only public showcase assets & markdown
+Get-ChildItem -Recurse -Force
+
+# 3. Initialize a fresh standalone Git repository
+git init
+
+# 4. Stage all showcase files (add screenshots + demo.gif beforehand if captured)
+git add .
+
+# 5. Review staged files before committing
+git status
+
+# 6. Create the initial public showcase commit
+git commit -m "docs: publish Travroidd architectural case study and animated showcase"
+
+# 7. Rename default branch to main
+git branch -M main
+
+# 8. Connect to your new empty public GitHub repository
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/travroidd-case-study.git
+
+# 9. Push to GitHub
+git push -u origin main
+
+
+PART 3: KEEP PRIVATE REPOSITORY CLEAN (OPTIONAL)
+--------------------------------------------------------------------------------
+From `y:\Travroidd\travroidd` (the private Travroidd app repo):
+Either move `travroidd-case-study` outside `y:\Travroidd\travroidd` after
+publishing, or add `travroidd-case-study/` to `.gitignore` in the private repo
+so you do not nest a second `.git` repository inside the main workspace.
+================================================================================
